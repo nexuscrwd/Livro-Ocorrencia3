@@ -946,7 +946,7 @@ export function App() {
               rightSlot={
                 <span
                   aria-label="Data automática"
-                  className="inline-flex items-center justify-center gap-1.5 h-10 px-3 rounded-[4px] bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emerald-900 whitespace-nowrap"
+                  className="inline-flex items-center justify-center gap-1.5 h-10 px-3 rounded-[4px] bg-white border border-emerald-200 text-xs font-semibold text-emerald-900 whitespace-nowrap"
                 >
                   <Calendar className="w-3.5 h-3.5 text-emerald-700" />
                   <span>{formatDateBR(form.dataTurno)}</span>
